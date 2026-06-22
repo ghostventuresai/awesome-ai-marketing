@@ -138,6 +138,9 @@ By **[Altern](https://altern.ai)**
 - **[Moz](https://www.moz.com)**  
   An AI-powered platform that helps marketers track SEO performance, identify ranking opportunities, and analyze competition.
 
+- **[NotFair](https://github.com/nowork-studio/NotFair)**  
+  Open-source Claude Code skills (~2.9k stars) for SEO, Google Ads, and Meta Ads. Connects to live account data through Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, schema markup, wasted-spend analysis, and creative fatigue checks.
+
 ## Customer Support
 
 - **[Ada](https://www.ada.support)**  
