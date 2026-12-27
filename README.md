@@ -36,6 +36,9 @@ By **[Altern](https://altern.ai)**
 - **[Ink for All](https://inkforall.com)**  
   An AI tool focused on optimizing written content for better SEO performance and audience engagement.
 
+- **[Sofia](https://www.sofia-post.com/en)**\
+  Drafts captions from photos sent over WhatsApp. A business owner can edit the copy and schedule the post in the same conversation.
+
 ## Personalization
 
 - **[Mutiny](https://www.mutiny.com)**  
